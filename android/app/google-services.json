@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1039363044131",
+    "project_id": "seepco-house",
+    "storage_bucket": "seepco-house.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1039363044131:android:384d85762a5e6aea2e5296",
+        "android_client_info": {
+          "package_name": "com.example.seepco_house"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEJS938dWJehb-F4oLS8R8eXSifgGky9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
