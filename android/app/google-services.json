@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1032745210986",
+    "project_id": "character-creation-103e8",
+    "storage_bucket": "character-creation-103e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1032745210986:android:6327c6ef460576e6e86613",
+        "android_client_info": {
+          "package_name": "com.example.character_creation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZm6qgavGWHw_HHiJD2HUzHRYiMJZA5fw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
